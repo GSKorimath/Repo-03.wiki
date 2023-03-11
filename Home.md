@@ -9,6 +9,9 @@ This lock is created with a basic knowledge of counters, here we used IC 7493 wh
 ### Simulation diagram
 ![dc_cp_fin1](https://user-images.githubusercontent.com/105170460/224493275-67af057b-1e00-4d3d-b67f-a364b3d0ed02.jpg)
 
+## - Mobile Charger
+## - 
+
 
  
 
